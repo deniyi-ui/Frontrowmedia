@@ -73,7 +73,13 @@ document.addEventListener('DOMContentLoaded', () => {
     { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
   );
 
+  // Start observing all elements
   elements.forEach(el => revealObserver.observe(el));
+
+  // Force reveal for contact footer elements immediately
+  document.querySelectorAll('.contact__links, .contact__copyright').forEach(el => {
+    el.classList.add('revealed');
+  });
 
 
   // -----------------------------------------------
