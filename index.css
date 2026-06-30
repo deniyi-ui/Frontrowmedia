@@ -727,13 +727,13 @@ img {
   background: var(--color-orange);
   padding: 50px 0;
   color: var(--color-black);
-  overflow: hidden;
 }
 
 .contact > .container {
   display: flex;
   flex-direction: column;
-  gap: 400px;
+  justify-content: space-between;
+  min-height: 80vh;
 }
 
 .contact__top {
@@ -748,7 +748,8 @@ img {
   font-weight: var(--fw-medium);
   text-transform: uppercase;
   line-height: normal;
-  width: 692px;
+  max-width: 692px;
+  flex: 1;
 }
 
 .contact__copy {
@@ -898,7 +899,7 @@ img {
 
   /* Contact */
   .contact > .container {
-    gap: 200px;
+    min-height: 60vh;
   }
 
   .contact__heading {
@@ -1008,7 +1009,7 @@ img {
 
   /* Contact */
   .contact > .container {
-    gap: 120px;
+    min-height: 50vh;
   }
 
   .contact__top {
@@ -1228,7 +1229,7 @@ img {
 
   /* Contact */
   .contact > .container {
-    gap: 80px;
+    min-height: 40vh;
   }
 
   .contact__heading {
@@ -1291,6 +1292,6 @@ img {
   }
 
   .contact > .container {
-    gap: 60px;
+    min-height: 30vh;
   }
 }
